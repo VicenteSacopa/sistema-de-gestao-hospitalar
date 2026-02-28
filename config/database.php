@@ -1,0 +1,3 @@
+<?php
+// Conexão com MySQL
+?>
